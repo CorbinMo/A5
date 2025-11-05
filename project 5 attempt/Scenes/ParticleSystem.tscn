@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=4]
+
+[node name="ParticleSystem" type="Node2D"]
+position = Vector2(240, 120)
+
+[node name="Particles" parent="." instance=ExtResource( 1 )]
+position = Vector2(0, 0)
+
+[ext_resource path="res://Scenes/Particles.tscn" type="PackedScene" id=1]

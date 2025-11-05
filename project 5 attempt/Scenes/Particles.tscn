@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=4]
+
+[node name="Particles" type="GpuParticles2D"]
+amount = 200
+lifetime = 2.5
+one_shot = false
+explosiveness = 0.0
+preprocess = 0.0
+speed_scale = 1.0
+emitting = true
+process_material = SubResource( 1 )
+script = ExtResource( 1 )
+
+[sub_resource type="ShaderMaterial" id=1]
+shader = ExtResource( 2 )
+
+[ext_resource path="res://Scripts/ParticleController.cs" type="Script" id=1]
+[ext_resource path="res://Shaders/custom_particle.gdshader" type="Shader" id=2]
